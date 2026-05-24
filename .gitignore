@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables (Safety for API keys)
+.env
+
+# Large datasets (Keep the folder empty!)
+data/u.data
+data/*.csv
+data/ml-100k/
